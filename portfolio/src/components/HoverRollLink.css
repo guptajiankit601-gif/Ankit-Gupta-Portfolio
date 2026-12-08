@@ -1,0 +1,42 @@
+.hover-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 24px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.hover-in {
+  position: relative;
+  display: block;
+  transition: transform var(--duration-fast) ease, color var(--duration-fast) ease;
+}
+
+.hover-in-clone {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  color: var(--accentColor);
+}
+
+.hover-link:hover .hover-in,
+.hover-link:focus-visible .hover-in {
+  transform: translateY(-100%);
+  color: var(--accentColor);
+}
+
+.hover-link--active {
+  color: var(--accentColor);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hover-in {
+    transition: color 0.2s ease;
+  }
+
+  .hover-link:hover .hover-in,
+  .hover-link:focus-visible .hover-in {
+    transform: none;
+  }
+}

@@ -1,0 +1,45 @@
+.hud-frame {
+  position: relative;
+}
+
+.hud-corner {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+}
+
+.hud-corner-tl {
+  top: 0;
+  left: 0;
+  border-top: 2px solid var(--accentColor);
+  border-left: 2px solid var(--accentColor);
+}
+
+.hud-corner-tr {
+  top: 0;
+  right: 0;
+  border-top: 2px solid var(--accentColor);
+  border-right: 2px solid var(--accentColor);
+}
+
+.hud-corner-bl {
+  bottom: 0;
+  left: 0;
+  border-bottom: 2px solid var(--accentColor);
+  border-left: 2px solid var(--accentColor);
+}
+
+.hud-corner-br {
+  bottom: 0;
+  right: 0;
+  border-bottom: 2px solid var(--accentColor);
+  border-right: 2px solid var(--accentColor);
+}
+
+.hud-frame--white .hud-corner {
+  width: 12px;
+  height: 12px;
+  border-width: 3px;
+  border-color: var(--textBright);
+}

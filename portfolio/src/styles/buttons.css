@@ -1,0 +1,113 @@
+/* ==========================================================================
+   Global Button & Interactive Pill Primitives (DESIGN_TOKENS.md)
+   ========================================================================== */
+
+.btn-pill-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-block-size: 32px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--borderActionPill);
+  background: var(--surfacePill);
+  color: var(--accentColor);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color var(--duration-fast) ease,
+    color var(--duration-fast) ease,
+    transform var(--duration-fast) ease,
+    box-shadow var(--duration-fast) ease;
+}
+
+.btn-pill-outline:hover {
+  background: var(--accentColor);
+  color: #0b0712;
+  box-shadow: var(--shadow-work-pill-hover);
+  transform: translateX(3px);
+}
+
+.btn-pill-accent {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-block-size: 44px;
+  padding: 15px 35px;
+  border-radius: var(--radius-cta);
+  border: 1px solid transparent;
+  background: var(--accentColor);
+  color: var(--surfaceBody);
+  font-size: var(--text-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform var(--duration-fast) ease, box-shadow var(--duration-fast) ease;
+}
+
+.btn-pill-accent:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-back-top-hover);
+}
+
+.btn-gradient-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-block-size: 44px;
+  padding: 12px 28px;
+  border-radius: var(--radius-cta);
+  border: 1px solid transparent;
+  background: var(--gradient-action-btn);
+  color: var(--textBright);
+  font-size: var(--text-md);
+  font-weight: 600;
+  box-shadow: var(--shadow-action-btn);
+  cursor: pointer;
+  transition: transform var(--duration-fast) ease, box-shadow var(--duration-fast) ease;
+}
+
+.btn-gradient-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-action-btn-hover);
+  color: var(--textBright);
+}
+
+.btn-pill-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-block-size: 40px;
+  padding: 10px 24px;
+  border-radius: var(--radius-cta);
+  border: 1px solid var(--borderGhostBtn);
+  background: transparent;
+  color: var(--accentColor);
+  font-size: var(--text-sm);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color var(--duration-fast) ease,
+    color var(--duration-fast) ease,
+    box-shadow var(--duration-fast) ease;
+}
+
+.btn-pill-ghost:hover {
+  background: var(--accentColor);
+  color: var(--backgroundColor);
+  box-shadow: var(--shadow-back-top-hover);
+}
+
+@media (forced-colors: active) {
+  .btn-pill-outline,
+  .btn-pill-accent,
+  .btn-gradient-primary,
+  .btn-pill-ghost {
+    border: 2px solid ButtonText;
+    background: ButtonFace;
+    color: ButtonText;
+  }
+}

@@ -1,0 +1,146 @@
+.contact-section {
+  margin: 50px auto 0;
+  padding: 40px 0 70px;
+  position: relative;
+  z-index: 2;
+  background-color: transparent;
+  min-height: 55vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.contact-section h2 {
+  margin: 0 0 36px;
+  font-size: 32px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--textBright);
+}
+
+.contact-flex {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.contact-box h3 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--textMuted);
+}
+
+.contact-box p {
+  margin: 0 0 22px;
+  font-size: 15px;
+  color: var(--textPrimary);
+}
+
+.contact-box p:last-child {
+  margin-bottom: 0;
+}
+
+.contact-email-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: color var(--duration-fast) ease;
+}
+
+.contact-email-link:hover {
+  color: var(--accentColor);
+}
+
+.contact-social-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.contact-social {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-width: 155px;
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--textPrimary);
+  border-bottom: 1px solid var(--borderSocialUnderline);
+  padding: 4px 0 6px;
+  transition: color var(--duration-fast) ease, border-color var(--duration-fast) ease;
+}
+
+.contact-social:hover {
+  color: var(--accentColor);
+  border-color: var(--accentColor);
+}
+
+.back-to-top-wrap {
+  margin-top: 56px;
+  display: flex;
+  justify-content: center;
+}
+
+@media only screen and (min-width: 600px) {
+  .contact-section h2 {
+    font-size: 40px;
+  }
+
+  .contact-social {
+    font-size: 18px;
+  }
+
+  .contact-box h3,
+  .contact-box p {
+    font-size: 15px;
+  }
+}
+
+@media only screen and (min-width: 901px) {
+  .contact-section {
+    margin-top: 0;
+    padding: 80px 0 120px;
+  }
+
+  .contact-section h2 {
+    font-size: 48px;
+  }
+
+  .contact-flex {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 32px;
+  }
+
+  .contact-social {
+    font-size: 22px;
+    min-width: 170px;
+  }
+}
+
+@media only screen and (min-width: 1300px) {
+  .contact-section h2 {
+    font-size: 55px;
+  }
+
+  .contact-social {
+    font-size: 24px;
+    min-width: 185px;
+  }
+}
+
+@media only screen and (min-width: 1600px) {
+  .contact-section h2 {
+    font-size: 60px;
+    margin-bottom: 40px;
+  }
+
+  .contact-social {
+    font-size: 25px;
+  }
+}

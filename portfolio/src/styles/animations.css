@@ -1,0 +1,109 @@
+@keyframes floatOrb1 {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(30px, 20px) scale(1.1);
+  }
+}
+
+@keyframes floatOrb2 {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(-20px, -30px) scale(1.05);
+  }
+}
+
+@keyframes movingTextRight {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes movingTextLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes blink {
+  0% {
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+  }
+  75% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes timelinePulse {
+  10%,
+  20%,
+  50%,
+  70%,
+  90% {
+    box-shadow: 0 0 5px 2px #d29bff;
+  }
+  0%,
+  30%,
+  64%,
+  80%,
+  100% {
+    box-shadow:
+      0 0 5px 2px #d29bff,
+      0 0 15px 5px #d097ff,
+      0 0 90px 16px #f2c0ff;
+  }
+}
+
+@keyframes vortexPulse {
+  0%,
+  100% {
+    transform: scale(1) translateY(0);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.05) translateY(-6px);
+    opacity: 1;
+  }
+}
+
+.landing-circle1 {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: floatOrb1 14s ease-in-out infinite;
+  }
+}
+
+.landing-circle2 {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: floatOrb2 18s ease-in-out infinite;
+  }
+}
+
+.career-dot {
+  box-shadow: 0 0 5px 2px #d29bff, 0 0 15px 5px #d097ff;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: timelinePulse 2.4s linear infinite;
+  }
+}
+
+.techstack-vortex__glow {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: vortexPulse 10s ease-in-out infinite;
+  }
+}

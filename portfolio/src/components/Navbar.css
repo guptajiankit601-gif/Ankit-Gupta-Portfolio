@@ -1,0 +1,132 @@
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  max-width: var(--cMaxWidth);
+  width: var(--cWidth);
+  padding: 15px 0;
+  position: fixed;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  z-index: var(--z-header);
+  transition: opacity var(--duration-fast) ease;
+}
+
+.navbar-title {
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.2px;
+  color: var(--textBright);
+  min-block-size: 24px;
+  display: inline-flex;
+  align-items: center;
+  transition: color var(--duration-fast) ease;
+}
+
+.navbar-title:hover {
+  color: var(--accentColor);
+}
+
+.navbar-connect {
+  position: absolute;
+  display: none;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 13px;
+  letter-spacing: 0.8px;
+  font-weight: 500;
+  color: var(--textPrimary);
+  white-space: nowrap;
+  transition: color var(--duration-fast) ease;
+}
+
+.navbar-connect:hover {
+  color: var(--accentColor);
+}
+
+.header nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  row-gap: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+}
+
+.header nav ul li {
+  position: relative;
+  color: var(--textMobileNav);
+}
+
+.nav-active-indicator {
+  display: none;
+}
+
+@media only screen and (min-width: 500px) {
+  .nav-active-indicator {
+    display: block;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -4px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--accentColor);
+    box-shadow: 0 0 10px rgba(194, 164, 255, 0.65);
+  }
+  .header {
+    align-items: center;
+    padding: 20px 0;
+  }
+
+  .navbar-title {
+    font-size: 16px;
+  }
+
+  .header nav ul {
+    flex-direction: row;
+    align-items: center;
+    column-gap: 40px;
+    font-size: 14px;
+  }
+
+  .header nav ul li {
+    color: var(--textPrimary);
+  }
+}
+
+@media only screen and (min-width: 900px) {
+  .navbar-connect {
+    display: block;
+    font-size: 14px;
+  }
+
+  .header nav ul {
+    column-gap: 56px;
+  }
+}
+
+@media only screen and (min-width: 1200px) {
+  .header {
+    padding: 35px 0;
+  }
+
+  .navbar-title {
+    font-size: 18px;
+  }
+
+  .navbar-connect {
+    font-size: 16px;
+  }
+
+  .header nav ul {
+    column-gap: 80px;
+    font-size: 16px;
+  }
+}

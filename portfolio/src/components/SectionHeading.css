@@ -1,0 +1,22 @@
+.section-heading-gradient {
+  margin: 0;
+  font-weight: 400;
+  font-size: 45px;
+  line-height: 1.05;
+  background: linear-gradient(180deg, var(--textBright) 25%, var(--accentIndigo) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media only screen and (min-width: 901px) {
+  .section-heading-gradient {
+    font-size: 50px;
+  }
+}
+
+@media only screen and (min-width: 1401px) {
+  .section-heading-gradient {
+    font-size: 70px;
+  }
+}
